@@ -1,0 +1,125 @@
+/* .stApp {
+    background-color: black;
+}
+
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    border-radius: 20px;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.65);
+    height: 100%;
+    text-align: center;
+    color: white;
+    padding-top: 250px;
+    border-radius: 20px;
+}
+
+
+.overlay h1 {
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.overlay p {
+    font-size: 25px;
+}
+
+.stButton > button {
+    width: 100%;
+    background: red;
+    color: white;
+    font-size: 24px;
+    border-radius: 10px;
+    padding: 14px;
+}
+ */
+
+
+
+ /* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BACKGROUND */
+.stApp {
+    background-image: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* DARK OVERLAY */
+.stApp::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    z-index: -1;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    font-size: 48px;
+    color: white !important;
+}
+
+/* SUBTEXT */
+h3, p, label {
+    color: #ddd !important;
+    text-align: center;
+}
+
+/* BUTTON */
+.stButton > button {
+    background: red;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+/* NETFLIX ROW */
+.movie-row {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px 10px;
+}
+
+/* HIDE SCROLLBAR */
+.movie-row::-webkit-scrollbar {
+    display: none;
+}
+
+/* CARD */
+.movie-card {
+    min-width: 160px;
+    flex: 0 0 auto;
+    text-align: center;
+}
+
+/* IMAGE */
+.movie-card img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.movie-card img:hover {
+    transform: scale(1.1);
+}
+
+/* TITLE */
+.movie-title {
+    margin-top: 8px;
+    font-size: 14px;
+    color: white;
+}
