@@ -26,8 +26,11 @@ footer {visibility: hidden;}
 
 
 
+import os
+
 def load_css():
-    with open("E:\Project_Folder\J_Book\ML_Project\Movie Recommendation System/style.css") as f:
+    css_path = os.path.join(os.path.dirname(__file__), "style.css")
+    with open(css_path) as f:
         st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
 load_css()
